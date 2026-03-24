@@ -1,0 +1,8 @@
+{
+  "sitemap_index": "https://www.buzzfeed.com/sitemap.xml",
+  "fetched_sitemaps": 2000,
+  "total_locs_processed": 712800,
+  "unique_profiles": 30603,
+  "out": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_users.jsonl",
+  "txt": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_users.txt"
+}

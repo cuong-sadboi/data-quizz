@@ -1,0 +1,16 @@
+{
+  "input": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_user_posts.jsonl",
+  "out": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_quiz_posts.jsonl",
+  "txt": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_quiz_posts.txt",
+  "seen_lines": 259067,
+  "processed": 39000,
+  "matched_quizzes": 6744,
+  "skipped": 220038,
+  "errors": 119,
+  "concurrency": 30,
+  "timeout_ms": 25000,
+  "elapsed_ms": 769687,
+  "processed_per_sec": 50.67,
+  "resume_from_hint": 259067,
+  "updated_at": "2026-03-12T02:48:36.197Z"
+}

@@ -1,0 +1,393 @@
+<body class="community-cms">
+    <svg style="display:none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24">
+        <svg viewBox="0 0 24 24" id="plus">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm7 14h-5v5h-4v-5h-5v-4h5v-5h4v5h5v4z"></path>
+        </svg>
+        <svg viewBox="0 0 24 24" id="cursor">
+            <path d="M11 9l10 7.675-4.236.71 2.659 5.422-2.44 1.193-2.675-5.474-3.308 2.863v-12.389zm0-5c-2.209 0-4 1.791-4 4 0 1.477.81 2.752 2 3.445v-1.225c-.609-.55-1-1.337-1-2.22 0-1.654 1.346-3 3-3s3 1.346 3 3c0 .246-.038.481-.094.709l.842.646c.154-.424.252-.877.252-1.355 0-2.209-1.791-4-4-4zm-2 9.65c-2.327-.826-4-3.044-4-5.65 0-3.309 2.691-6 6-6s6 2.691 6 6c0 .939-.223 1.824-.609 2.617l1.617 1.241c.631-1.145.992-2.459.992-3.858 0-4.418-3.581-8-8-8-4.418 0-8 3.582-8 8 0 3.727 2.551 6.849 6 7.738v-2.088z"></path>
+        </svg>
+        <svg viewBox="0 0 24 24" id="warning">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-1.351 6.493c-.08-.801.55-1.493 1.351-1.493s1.431.692 1.351 1.493l-.801 8.01c-.029.282-.266.497-.55.497s-.521-.215-.55-.498l-.801-8.009zm1.351 12.757c-.69 0-1.25-.56-1.25-1.25s.56-1.25 1.25-1.25 1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"></path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" id="circle-x">
+            <title>Delete</title>
+            <path d="M19 0C8.5 0 0 8.5 0 19s8.5 19 19 19 19-8.5 19-19S29.5 0 19 0zm8.5 24.7l-2.8 2.8-5.7-5.7-5.7 5.7-2.8-2.8 5.7-5.7-5.7-5.7 2.8-2.8 5.7 5.7 5.7-5.7 2.8 2.8-5.7 5.7 5.7 5.7z"></path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" id="caret-up">
+            <title>Caret up</title>
+            <path d="M34 28.5c-.5 0-1-.2-1.4-.6L19 14.3 5.4 27.9c-.8.8-2 .8-2.8 0-.8-.8-.8-2 0-2.8L19 8.7l16.4 16.4c.8.8.8 2 0 2.8-.4.4-.9.6-1.4.6z"></path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" id="caret-down">
+            <title>Caret down</title>
+            <path d="M19 29.3L2.6 12.9c-.8-.8-.8-2 0-2.8.8-.8 2-.8 2.8 0L19 23.7l13.6-13.6c.8-.8 2-.8 2.8 0 .8.8.8 2 0 2.8L19 29.3z"></path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" id="trash">
+            <title>Delete</title>
+            <path d="M32.9 7H26V6c0-3.3-2.7-6-6-6h-2c-3.3 0-6 2.7-6 6v1H5c-1.1 0-2 .9-2 2s.9 2 2 2h1l1.1 27h23.8l1.3-27h.7c1.1 0 2-.9 2-2s-.8-2-2-2zM15 6c0-1.7 1.3-3 3-3h2c1.7 0 3 1.3 3 3v1h-8V6zm12 29H11l-1-24h18l-1 24zm-12.5-4.4l-.8-15c0-.9.6-1.6 1.5-1.6.8 0 1.5.6 1.5 1.4l.8 15c0 .9-.6 1.6-1.5 1.6-.8 0-1.5-.6-1.5-1.4zm6-.2l.8-15c0-.8.7-1.4 1.5-1.4.9 0 1.5.7 1.5 1.6l-.8 15c0 .8-.7 1.4-1.5 1.4s-1.5-.7-1.5-1.6z"></path>
+        </svg>
+    </svg>
+
+    <div class="xs-col-12 xs-mx-auto xs-pt3">
+
+        <div class="clearfix">
+            <div class="col xs-col-6">
+                <h1 class="bold xs-mx-auto xs-px3 xs-mb05">
+                    Tap On Image Builder
+                </h1>
+            </div>
+            <div class="col xs-col-6 xs-text-right xs-px3">
+                <a class="hide-on-community" href="https://buzzfeed.slack.com/messages/format-support/" target="_blank" rel="noreferrer noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="svg-red svg-3">
+                    <title>Slack</title><path d="M445.3 261.8c-5.8-16.9-24.2-25.9-41.1-20.1l-40.3 13.8-23.9-69.7 47.1-16.1c16.9-5.8 25.9-24.2 20.1-41.1-5.8-16.9-24.2-25.9-41.1-20.1L319 124.6l-12.2-35.7C301 72 282.6 63 265.7 68.8c-16.9 5.8-25.9 24.2-20.1 41.1l12.2 35.7-69.7 23.9-14.6-42.5c-5.8-16.9-24.2-25.9-41.1-20.1-16.9 5.8-25.9 24.2-20.1 41.1l14.6 42.5-38 13C72 209.3 63 227.7 68.8 244.6c4.6 13.4 17.2 21.9 30.6 21.9 3.5 0 7-.6 10.5-1.8l38-13 23.9 69.7-44.7 15.3c-16.9 5.8-25.9 24.2-20.1 41.1 4.6 13.4 17.2 21.9 30.6 21.9 3.5 0 7-.6 10.5-1.8l44.7-15.3 14.6 42.5C212 438.5 224.6 447 238 447c3.5 0 7-.6 10.5-1.8 16.9-5.8 25.9-24.2 20.1-41.1L254 361.6l69.7-23.9 16.9 49.3c4.6 13.4 17.2 21.9 30.6 21.9 3.5 0 7-.6 10.5-1.8 16.9-5.8 25.9-24.2 20.1-41.1l-16.9-49.3 40.3-13.8c16.9-5.8 25.9-24.2 20.1-41.1zM233 300.3l-23.9-69.7 69.7-23.9 23.9 69.7-69.7 23.9z"></path>
+                </svg>
+                <span class="bold link-gray xs-text-5">format-support</span></a>
+                <div class="xs-inline-block js-history-container xs-pl2"><button class="js-recovery-button button button--small button--secondary
+">
+  Version History
+</button>
+</div>
+            </div>
+        </div>
+
+        <div class="xs-col-12 xs-mt1">
+
+            <div class="xs-mb2" id="section-loading" style="display: none;">
+                <h2 class="bold xs-mb2 xs-ml3">Loading, just a second!</h2>
+            </div>
+
+            <section id="section-start" style="display: none;">
+
+                <div class="xs-mb4 xs-px3">
+
+                    <h2 class="bold xs-mb2">Let's make a new one!</h2>
+
+                    <p class="xs-mb2">Hi, friend! Would you like to make a Trivia based quiz (where the player is right or wrong), or a Personality
+                        based quiz (where each answer nudges them toward a different result)?</p>
+
+                    <div>
+                        <button data-type="trivia" class="button button--secondary startBtn">New Trivia Quiz</button>
+                        <button data-type="personality" class="button button--secondary startBtn">New Personality Quiz</button>
+                    </div>
+
+                    <div class="hide-on-community">
+                        <h2 class="bold xs-mb2 xs-mt3">Alternatively, why not work on an existing one?</h2>
+
+                        <div>
+                            <button id="loadEmbed" class="button button--secondary">Load Existing Embed</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="xs-mb2" id="section-load">
+
+                <div class="xs-mb4 xs-px3">
+
+                    <h2 class="bold xs-mb2">Load an existing embed.</h2>
+
+                    <label class="form-label">Paste the embed code here:</label>
+                    <textarea class="textarea xs-mb4 monospace" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" id="embed-code-input"></textarea>
+
+                    <p><button id="parseEmbed" class="button button--secondary">Edit This Embed</button></p>
+
+                    <p class="xs-mt3 xs-mb2">You can also load up a pre-built quiz if that's useful!</p>
+
+                    <p>
+                        <button id="loadReferenceTrivia" class="button button--secondary">Load Reference Trivia</button>
+                        <button id="loadReferencePersonality" class="button button--secondary">Load Reference Personality</button></p>
+
+                </div>
+
+            </section>
+
+            <section class="xs-mb4 xs-px3" id="type-confirm" style="display: block;">
+
+                <h3><span class="quizType">trivia</span></h3>
+
+            </section>
+
+            
+
+            <section class="xs-mb2 main-quiz-section" id="section-questions" style="display: block;">
+
+                <div class="questionArea js-question-area"><div class="question js-question xs-mb4 js-question-1" id="dt-question-1" data-question-id="1">
+
+    <div class="fill-gray-darker xs-py05 xs-px3 xs-flex xs-flex-justify-space-between xs-flex-align-center">
+        <div class="xs-pr1">
+            <a class="link-white move-question-up xs-block" href="javascript:;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="svg-3 svg-white">
+                    <title>Caret up</title>
+                    <use xlink:href="#caret-up"></use>
+                </svg>
+            </a>
+            <a class="link-white move-question-down xs-block" href="javascript:;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="svg-3 svg-white">
+                    <title>Caret down</title>
+                    <use xlink:href="#caret-down"></use>
+                </svg>
+            </a>
+        </div>
+        <div class="text-white xs-text-3 xs-flex-grow-1 xs-pl05 js-question-headline-1">
+            Question 1 of 1
+        </div>
+        <div class="xs-float-right">
+            <a class="duplicate-question link-white xs-pr2" href="javascript:;">Duplicate</a>
+            <a class="delete-question js-delete-question link-white" href="javascript:;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="svg-2 svg-white">
+                    <title>Delete</title>
+                    <use xlink:href="#trash"></use>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <div class="js-question-content js-question-content-1 xs-mb4" data-question-id="1">
+        <div class="xs-px3 xs-mt3">
+            <p class="xs-text-6 text-gray-lightest xs-py05 xs-text-right"><em>_em_</em> &nbsp; [Link](http://a.com)</p>
+            <input type="text" class="text-input sync-question js-question__text" placeholder="Question Text" value="">
+        </div>
+        <div class="xs-relative">
+                <div class="js-target-select-mode xs-p1 xs-absolute fill-white xs-mx3 xs-z3" style="display:none;">
+                    <span id="target-select-title-1" class="xs-text-5 bold xs-mr1">Target Type</span>
+                    <div class="button-group--small" aria-labelledby="target-select-title-1" role="radiogroup">
+                        <input class="button-group__radio" type="radio" id="target-select-correct-1" value="true" name="targetselect1" checked="checked">
+                        <label class="button-group__item" for="target-select-correct-1">Correct</label>
+                        <input class="button-group__radio" type="radio" id="target-select-incorrect-1" value="false" name="targetselect1">
+                        <label class="button-group__item" for="target-select-incorrect-1">Incorrect</label>
+                    </div>
+                </div>
+            <div class="js-image-component xs-mx3"><div class="image-uploader  image-uploader--compact image-uploader--no-image image-uploader--attributed"><div class="image-uploader__image"></div><div class="image-uploader__attributions"><div class="attributions  attributions--compact"><div class=" component--textinput singleline"><label class="form-label xs-mt1">Credit <span class="form-label__softRequired text-orange bold">*</span></label><textarea class="image-credit text-input xs-block" rows="1" data-validation-helper="An image credit for a question is missing" placeholder="Who Owns it?" title=""></textarea></div><div class=" component--textinput singleline"><label class="form-label xs-mt1">Via </label><textarea class="js-via text-input xs-block" rows="1" data-validation-helper="" placeholder="Source URL" title=""></textarea></div><div class=" component--textinput singleline"><label class="form-label xs-mt1">Alt Text </label><textarea class=" text-input xs-block" rows="1" data-validation-helper="" placeholder="Briefly describe this image for readers with visual impairments" title=""></textarea></div></div></div><div class="image-uploader__prompt"><div class="upload-prompt"><div class="drop-target xs-p4"><div class="dialog-box xs-text-1 bold drop-target-dialog" role="button" tabindex="0"><div class="table"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38"><title>Photo drag</title><path d="M0 3v32h38V3H0zm29 13c-1.3-1.3-2.7-1.3-4 0l-8 8-2-2c-1.3-1.3-2.7-1.3-4 0l-7 7V7h30v14.1L29 16zm-15-2c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3 3 1.3 3 3z"></path></svg> Drop image to upload</span></div></div><form><input type="file" accept="image/jpg, image/jpeg, image/png"></form><div class="xs-inline-block xs-mx-auto"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="xs-block xs-mx-auto xs-mb2 xs-mt2"><title>Photo</title><path d="M8 11c0-1.7 1.3-3 3-3s3 1.3 3 3-1.3 3-3 3-3-1.3-3-3zm16 12v12l2.6-1 1.5 4 2.8-1-1.5-4 2.6-1-8-9zM38 0v32h-2l-9.8-11c-.6-.7-1.4-1-2.2-1-.4 0-.7.1-1.1.2-1.1.4-1.9 1.6-1.9 2.8v9H0V0h38zm-4 4H4v22l7-7c1.3-1.3 2.7-1.3 4 0l2 2 8-8c1.3-1.3 2.7-1.3 4 0l5 5.1V4z"></path></svg></div></div></div></div></div></div>
+        </div>
+        <div class="js-target-area-placeholder"></div>
+    </div>
+
+    <div class="js-question-reveal js-question-reveal-1" data-question-id="1">
+        <div class="xs-px3 xs-mb2">
+            <div class="triviaArea clearfix" data-question-id="1">
+                <label class="form-label">Reveal When Answered</label>
+                <div class="js-image-component col xs-col-4"><div class="image-uploader  image-uploader--compact image-uploader--no-image image-uploader--attributed"><div class="image-uploader__image"></div><div class="image-uploader__attributions"><div class="attributions  attributions--compact"><div class=" component--textinput singleline"><textarea class="image-credit text-input xs-block" rows="1" data-validation-helper="An image credit for a reveal image is missing" placeholder="Credit" title="Who Owns it?"></textarea></div><div class=" component--textinput singleline"><textarea class="js-via text-input xs-block" rows="1" data-validation-helper="" placeholder="Via" title="Source URL"></textarea></div><div class=" component--textinput singleline"><textarea class=" text-input xs-block" rows="1" data-validation-helper="" placeholder="Alt Text" title="Briefly describe this image for readers with visual impairments"></textarea></div></div></div><div class="image-uploader__prompt"><div class="upload-prompt"><div class="drop-target xs-p4"><div class="dialog-box xs-text-1 bold drop-target-dialog" role="button" tabindex="0"><div class="table"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38"><title>Photo drag</title><path d="M0 3v32h38V3H0zm29 13c-1.3-1.3-2.7-1.3-4 0l-8 8-2-2c-1.3-1.3-2.7-1.3-4 0l-7 7V7h30v14.1L29 16zm-15-2c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3 3 1.3 3 3z"></path></svg> Drop image to upload</span></div></div><form><input type="file" accept="image/*"></form><div class="xs-inline-block xs-mx-auto"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="xs-block xs-mx-auto xs-mb2 xs-mt2"><title>Photo</title><path d="M8 11c0-1.7 1.3-3 3-3s3 1.3 3 3-1.3 3-3 3-3-1.3-3-3zm16 12v12l2.6-1 1.5 4 2.8-1-1.5-4 2.6-1-8-9zM38 0v32h-2l-9.8-11c-.6-.7-1.4-1-2.2-1-.4 0-.7.1-1.1.2-1.1.4-1.9 1.6-1.9 2.8v9H0V0h38zm-4 4H4v22l7-7c1.3-1.3 2.7-1.3 4 0l2 2 8-8c1.3-1.3 2.7-1.3 4 0l5 5.1V4z"></path></svg></div></div></div></div></div></div>
+
+                <div class="col xs-col-8 xs-pl2">
+                    <textarea class="text-input reveal-height sync-question js-reveal__text" placeholder="Reveal text"></textarea>
+                    <p class="xs-text-6 text-gray-lightest xs-py05 xs-text-right xs-mb1">
+                        <em>_em_</em> &nbsp; <strong>**strong**</strong> &nbsp; [Link](http://a.com)</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+</div>
+
+                <div class="xs-px3">
+                    <button id="addQuestion" class="xs-col-12 button button--icon">
+                        <svg viewBox="0 0 24 24">
+                            <use xlink:href="#plus"></use>
+                        </svg>
+                        Add a question
+                    </button>
+                </div>
+
+            </section><section class="xs-mb2 main-quiz-section" id="section-results" style="display: block;">
+
+                <div class="fill-gray-darker xs-px3 xs-py2 xs-mb3">
+                    <span class="text-white xs-text-3">Results</span>
+                </div>
+
+                <div class="resultArea js-result-area"><div class="result js-result js-result-1 xs-mb4 xs-px3 clearfix" id="dt-result-1" data-result-id="1">
+    <div class="clearfix xs-mb2">
+        <p class="xs-text-3 bold xs-float-left js-result-headline-1">Result 1</p>
+        <div class="xs-float-right">
+            <a class="delete-result js-delete-result circle" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="svg--delete svg-3 xs-block">
+                    <use xlink:href="#circle-x"></use>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <div class="js-image-component col xs-col-4"><div class="image-uploader  image-uploader--compact image-uploader--no-image image-uploader--attributed"><div class="image-uploader__image"></div><div class="image-uploader__attributions"><div class="attributions  attributions--compact"><div class=" component--textinput singleline"><textarea class="image-credit text-input xs-block" rows="1" data-validation-helper="An image credit is missing from a result" placeholder="Credit" title="Who Owns it?"></textarea></div><div class=" component--textinput singleline"><textarea class="js-via text-input xs-block" rows="1" data-validation-helper="" placeholder="Via" title="Source URL"></textarea></div><div class=" component--textinput singleline"><textarea class=" text-input xs-block" rows="1" data-validation-helper="" placeholder="Alt Text" title="Briefly describe this image for readers with visual impairments"></textarea></div></div></div><div class="image-uploader__prompt"><div class="upload-prompt"><div class="drop-target xs-p4"><div class="dialog-box xs-text-1 bold drop-target-dialog" role="button" tabindex="0"><div class="table"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38"><title>Photo drag</title><path d="M0 3v32h38V3H0zm29 13c-1.3-1.3-2.7-1.3-4 0l-8 8-2-2c-1.3-1.3-2.7-1.3-4 0l-7 7V7h30v14.1L29 16zm-15-2c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3 3 1.3 3 3z"></path></svg> Drop image to upload</span></div></div><form><input type="file" accept="image/*"></form><div class="xs-inline-block xs-mx-auto"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="xs-block xs-mx-auto xs-mb2 xs-mt2"><title>Photo</title><path d="M8 11c0-1.7 1.3-3 3-3s3 1.3 3 3-1.3 3-3 3-3-1.3-3-3zm16 12v12l2.6-1 1.5 4 2.8-1-1.5-4 2.6-1-8-9zM38 0v32h-2l-9.8-11c-.6-.7-1.4-1-2.2-1-.4 0-.7.1-1.1.2-1.1.4-1.9 1.6-1.9 2.8v9H0V0h38zm-4 4H4v22l7-7c1.3-1.3 2.7-1.3 4 0l2 2 8-8c1.3-1.3 2.7-1.3 4 0l5 5.1V4z"></path></svg></div></div></div></div></div></div>
+
+    <div class="col xs-col-8 xs-pl2">
+        <div class="col xs-col-6">
+            <input type="text" class="text-input sync-result result-title js-result__title" placeholder="Result Title" value="">
+        </div>
+            <div class="col xs-col-6">
+                <input type="number" class="text-input sync-result js-result__pointsRequired integer xs-border-left-none" placeholder="Correct Answers Reqd." value="">
+            </div>
+        <textarea class="text-input sync-result result-height js-result__description xs-border-top-none" placeholder="Result Text"></textarea>
+        <p class="xs-text-6 text-gray-lightest xs-py05 xs-text-right xs-mb1">
+            <em>_em_</em> &nbsp; <strong>**strong**</strong> &nbsp; [Link](http://a.com)
+        </p>
+    </div>
+
+</div>
+</div>
+
+                <div class="xs-px3">
+                    <button id="addResult" class="button button--icon xs-col-12 xs-mb3">
+                        <svg viewBox="0 0 24 24">
+                            <use xlink:href="#plus"></use>
+                        </svg>
+                        Add a result
+                    </button>
+                </div>
+            </section>
+
+            
+
+            <section class="xs-px3 xs-mb2 main-quiz-section" id="section-language" style="display: block;">
+
+                <button class="button button--small button--secondary js-show-language">Customize Language</button>
+
+                <div id="languageArea" class="clearfix xs-mb2 js-hidden js-language"><label class="form-label">Language</label>
+
+<div class="clearfix">
+    <div class="col xs-col-4 sm-col-2">
+        <label class="form-label">Name</label>
+    </div>
+    <div class="col xs-col-8 sm-col-4">
+        <label class="form-label">Localised String</label>
+    </div>
+</div>
+<div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            you_got
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="you_got" value="You got:">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            of
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="of" value="of">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            tweet
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="tweet" value="Tweet">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            twitter_via
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="twitter_via" value="Buzzfeed">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            share
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="share" value="Share">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            i_got
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="i_got" value="I got:">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            on
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="on" value="on">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            correct
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="correct" value="Correct">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            wrong
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="wrong" value="Wrong!">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            copy_link
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="copy_link" value="Copy link">
+        </div>
+
+</div><div class="language col xs-col-12 sm-col-6 xs-mb1">
+
+        <div class="col xs-col-4 lang_id xs-pr1 xs-py1">
+            retake
+        </div>
+        <div class="col xs-col-8 xs-pr1">
+            <input type="text" class="text-input sync-language" data-id="retake" value="Replay">
+        </div>
+
+</div></div>
+
+            </section>
+
+            <section class="xs-mb2 main-quiz-section xs-px3" id="section-export" style="display: block;">
+
+                <div id="section-error" class="section-error js-hidden"></div>
+                <div class="xs-text-right">
+                    <div id="popover-error" class="popover-left js-hidden"></div>
+                    <div id="popover-cancel" class="popover-left js-hidden"></div>
+                    <button class="button xs-mb2 button--secondary" id="in-progress-cancel">Cancel</button>
+                    <button class="button xs-mb2" id="save-quiz">Save And Close</button>
+                </div>
+
+            </section>
+
+        </div>
+
+    </div>
+
+    <div class="modal">
+        <div class="modal__content xs-mt0 sm-mt6 xs-col-12 sm-col-9 md-col-7 lg-col-5">
+            <a class="modal__close js-hide-modal" href="javascript:">
+            <svg viewBox="0 0 38 38" class="modal__close-icon" xmlns="http://www.w3.org/2000/svg">
+              <title>Close</title>
+                <path d="M30.3 10.5l-2.8-2.8-8.5 8.5-8.5-8.5-2.8 2.8 8.5 8.5-8.5 8.5 2.8 2.8 8.5-8.5 8.5 8.5 2.8-2.8-8.5-8.5z"></path>
+            </svg>
+          </a>
+          <div class="js-modal-contents"><h2 class="xs-text-2 bold">Loading...</h2>
+<p class="xs-mt2">Fun fact: this server is powered by a lemon and two electrodes.</p>
+
+</div>
+        </div>
+    </div>
+
+<script type="text/javascript" src="/static-assets/buzz-format-platform/tap_on_image/js/builder.8ee7442f69c6f682fc2b.js"></script>
+
+
+</body>

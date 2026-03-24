@@ -1,0 +1,9 @@
+{
+  "users_input": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_users.jsonl",
+  "target_users": 30603,
+  "sitemap_index": "https://www.buzzfeed.com/sitemap.xml",
+  "fetched_sitemaps": 2000,
+  "total_locs_processed": 712801,
+  "total_posts_found": 595837,
+  "out": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_user_posts.jsonl"
+}

@@ -1,0 +1,500 @@
+<body class="community-cms">
+    <svg style="display:none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 24 24">
+        <svg viewBox="0 0 24 24" id="plus">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm7 14h-5v5h-4v-5h-5v-4h5v-5h4v5h5v4z"></path>
+        </svg>
+        <svg viewBox="0 0 24 24" id="question">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm0 18.25c-.69 0-1.25-.56-1.25-1.25s.56-1.25 1.25-1.25c.691 0 1.25.56 1.25 1.25s-.559 1.25-1.25 1.25zm1.961-5.928c-.904.975-.947 1.514-.935 2.178h-2.005c-.007-1.475.02-2.125 1.431-3.468.573-.544 1.025-.975.962-1.821-.058-.805-.73-1.226-1.365-1.226-.709 0-1.538.527-1.538 2.013h-2.01c0-2.4 1.409-3.95 3.59-3.95 1.036 0 1.942.339 2.55.955.57.578.865 1.372.854 2.298-.016 1.383-.857 2.291-1.534 3.021z"></path>
+        </svg>
+        <svg viewBox="0 0 24 24" id="cursor">
+            <path d="M11 9l10 7.675-4.236.71 2.659 5.422-2.44 1.193-2.675-5.474-3.308 2.863v-12.389zm0-5c-2.209 0-4 1.791-4 4 0 1.477.81 2.752 2 3.445v-1.225c-.609-.55-1-1.337-1-2.22 0-1.654 1.346-3 3-3s3 1.346 3 3c0 .246-.038.481-.094.709l.842.646c.154-.424.252-.877.252-1.355 0-2.209-1.791-4-4-4zm-2 9.65c-2.327-.826-4-3.044-4-5.65 0-3.309 2.691-6 6-6s6 2.691 6 6c0 .939-.223 1.824-.609 2.617l1.617 1.241c.631-1.145.992-2.459.992-3.858 0-4.418-3.581-8-8-8-4.418 0-8 3.582-8 8 0 3.727 2.551 6.849 6 7.738v-2.088z"></path>
+        </svg>
+        <svg viewBox="0 0 24 24" id="warning">
+            <path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-1.351 6.493c-.08-.801.55-1.493 1.351-1.493s1.431.692 1.351 1.493l-.801 8.01c-.029.282-.266.497-.55.497s-.521-.215-.55-.498l-.801-8.009zm1.351 12.757c-.69 0-1.25-.56-1.25-1.25s.56-1.25 1.25-1.25 1.25.56 1.25 1.25-.56 1.25-1.25 1.25z"></path>
+        </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" id="circle-x">
+            <title>Delete</title>
+            <path d="M19 0C8.5 0 0 8.5 0 19s8.5 19 19 19 19-8.5 19-19S29.5 0 19 0zm8.5 24.7l-2.8 2.8-5.7-5.7-5.7 5.7-2.8-2.8 5.7-5.7-5.7-5.7 2.8-2.8 5.7 5.7 5.7-5.7 2.8 2.8-5.7 5.7 5.7 5.7z"></path>
+        </svg>
+    </svg>
+
+    <div class="xs-col-12 xs-mx-auto xs-pt3">
+        <div class="js-builder-header"><div><div class="clearfix xs-mb2 xs-px3"><div class="col xs-col-6"><h1 class="bold xs-mx-auto xs-mb05 ">Scale Quiz Builder</h1><h3 class="">Personality</h3></div><div class="col xs-col-6 xs-text-right"><a href="https://buzzfeed.slack.com/messages/format-support/" target="_blank" rel="noreferrer noopener" class="hide-on-community"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="svg-red svg-3"><title>Slack</title><path d="M445.3 261.8c-5.8-16.9-24.2-25.9-41.1-20.1l-40.3 13.8-23.9-69.7 47.1-16.1c16.9-5.8 25.9-24.2 20.1-41.1-5.8-16.9-24.2-25.9-41.1-20.1L319 124.6l-12.2-35.7C301 72 282.6 63 265.7 68.8c-16.9 5.8-25.9 24.2-20.1 41.1l12.2 35.7-69.7 23.9-14.6-42.5c-5.8-16.9-24.2-25.9-41.1-20.1-16.9 5.8-25.9 24.2-20.1 41.1l14.6 42.5-38 13C72 209.3 63 227.7 68.8 244.6c4.6 13.4 17.2 21.9 30.6 21.9 3.5 0 7-.6 10.5-1.8l38-13 23.9 69.7-44.7 15.3c-16.9 5.8-25.9 24.2-20.1 41.1 4.6 13.4 17.2 21.9 30.6 21.9 3.5 0 7-.6 10.5-1.8l44.7-15.3 14.6 42.5C212 438.5 224.6 447 238 447c3.5 0 7-.6 10.5-1.8 16.9-5.8 25.9-24.2 20.1-41.1L254 361.6l69.7-23.9 16.9 49.3c4.6 13.4 17.2 21.9 30.6 21.9 3.5 0 7-.6 10.5-1.8 16.9-5.8 25.9-24.2 20.1-41.1l-16.9-49.3 40.3-13.8c16.9-5.8 25.9-24.2 20.1-41.1zM233 300.3l-23.9-69.7 69.7-23.9 23.9 69.7-69.7 23.9z"></path></svg><span class="bold link-gray xs-text-5">format-support</span></a><div class="xs-inline-block xs-pl2"><button class="button button--small button--secondary ">Version History</button></div></div></div></div></div>
+
+        <section class="xs-mb2 xs-px3 js-hidden" id="section-start">
+            <div class="xs-mb4">
+                <h3 class="xs-mt2 xs-mb1 bold">Make a new quiz</h3>
+                <p class="xs-mb2">Would you like to make a Trivia based quiz (where the player is right or wrong), or a Personality based quiz (where each answer nudges them toward a different result)?</p>
+                <div>
+                    <button data-type="basic" class="button startBtn">New Trivia Quiz</button>
+                    <button data-type="basic_extended" class="button startBtn">New Personality Quiz</button>
+                    <button id="loadEmbed" class="button button--secondary hide-on-community">Import</button>
+                    <button id="cancel-button" class="xs-float-right button button--secondary">Cancel</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="js-hidden xs-p3" id="section-load">
+
+            <h2 class="bold xs-mb2">Import an older Scale Quiz</h2>
+
+            <label class="form-label">Paste the <code>&lt;!--UKNF --&gt;</code> style embed code here:</label>
+            <textarea class="textarea xs-mb4" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" id="embed-code-input"></textarea>
+
+            <p><button id="parseEmbed" class="button button--secondary">Edit Legacy Embed</button></p>
+
+            <p class="xs-mt3 xs-mb2">You can also load up a pre-built quiz if that's useful!
+            </p>
+
+            <p>
+                <button id="loadReferenceTrivia" class="button button--secondary">Load Reference Trivia</button>
+                <button id="loadReferencePersonality" class="button button--secondary">Load Reference Personality</button>
+            </p>
+
+            <p class="xs-mt2">
+                <button id="escapeImport" class="button button--small">Back</button>
+            </p>
+
+        </section>
+
+        <section class="xs-mb3 main-quiz-section" id="section-results">
+
+            <div class="js-results-header"><div class="fill-gray-darker xs-px3 xs-flex xs-flex-justify-space-between xs-flex-align-center xs-mb3"><div class="xs-pr1"> </div><div class="text-white xs-text-3 xs-flex-grow-1 xs-pl05 xs-py2">Results</div></div></div>
+
+            <div id="resultArea" class="xs-px3" style=""><div class="result js-result xs-mb2" id="dt-result-1" data-result-id="1">
+    <div class="xs-mb2">
+        <span class="bold xs-text-3">Result 1</span>
+        <div class="xs-float-right">
+            <a class="delete-result circle fill-white" href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="svg-gray svg-2">
+                    <use xlink:href="#circle-x"></use>
+                </svg>
+             </a>
+        </div>
+    </div>
+
+
+    <div class="xs-flex">
+        <div class="xs-pr2 result-image-box">
+            <div class="xs-mb2">
+                <label for="file_result_1" class="js-file-upload-label">
+                    <div class="xs-p3 xs-border-lighter">
+                        <div class="result-image-box__dotted xs-border-lighter xs-p2 md-p3">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38">
+                                <path d="M0 3v32h38V3H0zm29 13c-1.3-1.3-2.7-1.3-4 0l-8 8-2-2c-1.3-1.3-2.7-1.3-4 0l-7 7V7h30v14.1L29 16zm-15-2c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3 3 1.3 3 3z"></path>
+                                <title>Upload Result Image</title>
+                            </svg>
+                        </div>
+                    </div>
+                </label>
+                <p class="file-is-uploading" style="display:none">Uploading your image...</p>
+                <input id="file_result_1" class="file-upload" style="display:none" type="file">
+            </div>
+        
+        </div>
+        <div class="xs-flex-grow-1">
+            <label class="form-label js-hidden">You Got:<span class="form-label--required">*</span></label>
+            <input type="text" data-validation-helper="Result title for question 1." class="text-input sync-result result-title required" placeholder="Result title text" value="">
+            <p class="xs-text-6 text-gray-lightest xs-py05 xs-text-right"><em>_em_</em> &nbsp; [Link](http://a.com)</p>
+            <label class="form-label js-hidden">Result Description</label>
+            <textarea class="text-input textarea sync-result result-description" placeholder="Result description text"></textarea>
+            <p class="xs-text-6 text-gray-lightest xs-py05 xs-text-right xs-mb1"><em>_em_</em> &nbsp; <strong>**strong**</strong> &nbsp; [Link](http://a.com)</p>
+        </div>
+    </div>
+</div>
+</div>
+
+            <div class="xs-px3">
+                <button id="addResult" class="button button--icon button--secondary xs-col-12">
+                    <svg viewBox="0 0 24 24">
+                        <use xlink:href="#plus"></use>
+                    </svg>
+                    Add Result
+                </button>
+            </div>
+
+        </section><section class="xs-mb4 main-quiz-section" id="section-questions">
+
+            <div id="questionArea" class="clearfix" style=""><div class="question js-question clearfix xs-mb4" id="dt-question-1" data-question-id="1">
+    
+    <!-- start question header bar -->
+    <div class="js-section-header"><div class="fill-gray-darker xs-px3 xs-flex xs-flex-justify-space-between xs-flex-align-center "><div class="xs-pr1"> </div><div class="text-white xs-text-3 xs-flex-grow-1 xs-pl05 xs-py2">Question 1</div><button class="button-reset link-white xs-block"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="svg-2 svg-white xs-mr2"><title>Duplicate</title><path d="M17.337 16.012c-.73 0-1.325.594-1.325 1.325V32.3c0 .732.594 1.325 1.325 1.325H32.3c.732 0 1.325-.593 1.325-1.325V17.338c0-.732-.593-1.326-1.325-1.326H17.338zm0-4H32.3c2.94 0 5.325 2.385 5.325 5.325V32.3c0 2.94-2.384 5.325-5.325 5.325H17.338c-2.94 0-5.326-2.384-5.326-5.325V17.338c0-2.94 2.385-5.326 5.325-5.326zm6.42 9.4v6.753h2v-6.753h-2zm4.377 2.376H21.38v2h6.754v-2zm-20.771-1.8H5.7c-.732 0-1.325-.594-1.325-1.325V5.7c0-.732.593-1.325 1.325-1.325h14.963c.73 0 1.325.593 1.325 1.325v1.662c0 1.105.895 2 2 2 1.104 0 2-.895 2-2V5.7c0-2.94-2.385-5.325-5.325-5.325H5.7C2.76.375.375 2.76.375 5.7v14.963c0 2.94 2.384 5.325 5.325 5.325h1.662c1.105 0 2-.896 2-2 0-1.105-.895-2-2-2z"></path></svg></button><button class="button-reset link-white xs-block"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="svg-2 svg-white"><title>Delete</title><path d="M32.9 7H26V6c0-3.3-2.7-6-6-6h-2c-3.3 0-6 2.7-6 6v1H5c-1.1 0-2 .9-2 2s.9 2 2 2h1l1.1 27h23.8l1.3-27h.7c1.1 0 2-.9 2-2s-.8-2-2-2zM15 6c0-1.7 1.3-3 3-3h2c1.7 0 3 1.3 3 3v1h-8V6zm12 29H11l-1-24h18l-1 24zm-12.5-4.4l-.8-15c0-.9.6-1.6 1.5-1.6.8 0 1.5.6 1.5 1.4l.8 15c0 .9-.6 1.6-1.5 1.6-.8 0-1.5-.6-1.5-1.4zm6-.2l.8-15c0-.8.7-1.4 1.5-1.4.9 0 1.5.7 1.5 1.6l-.8 15c0 .8-.7 1.4-1.5 1.4s-1.5-.7-1.5-1.6z"></path></svg></button></div></div>
+    <!-- end question header bar -->
+
+    <!-- start question text input -->
+    <div class="text-input-container input-question-name xs-px3 xs-mt2"><div class="component--textinput  singleline"><textarea class="component--textinput-field text-input xs-block " rows="1" placeholder="Question Text"></textarea><p class="xs-text-6 text-gray-lightest xs-mt05 xs-text-right "><b>**bold**</b><span> &nbsp; </span><i>_italic_</i><span> &nbsp; </span>[Link](https://a.com)</p></div></div>
+    <!-- end question text input -->
+
+    <!-- start question image area -->
+    <div class="image-uploader-container xs-px3 xs-mt2"><div class="image-uploader xs-mt2 xs-mb2 "><div class="upload-prompt"><div class="drop-target xs-p4"><div class="dialog-box xs-text-1 bold drop-target-dialog"><div class="table"><span><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38"><title>Image</title><path d="M0 3v32h38V3H0zm29 13c-1.3-1.3-2.7-1.3-4 0l-8 8-2-2c-1.3-1.3-2.7-1.3-4 0l-7 7V7h30v14.1L29 16zm-15-2c0 1.7-1.3 3-3 3s-3-1.3-3-3 1.3-3 3-3 3 1.3 3 3z"></path></svg> Drop image to upload</span></div></div><form><input type="file" accept="image/*"></form><div class="xs-inline-block xs-mx-auto"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="xs-block xs-mx-auto xs-mb2"><title>Upload</title><path d="M8 11c0-1.7 1.3-3 3-3s3 1.3 3 3-1.3 3-3 3-3-1.3-3-3zm16 12v12l2.6-1 1.5 4 2.8-1-1.5-4 2.6-1-8-9zM38 0v32h-2l-9.8-11c-.6-.7-1.4-1-2.2-1-.4 0-.7.1-1.1.2-1.1.4-1.9 1.6-1.9 2.8v9H0V0h38zm-4 4H4v22l7-7c1.3-1.3 2.7-1.3 4 0l2 2 8-8c1.3-1.3 2.7-1.3 4 0l5 5.1V4z"></path></svg><span class="xs-text-5 xs-block xs-pb2">Drag and drop or <span class="link-blue">click to upload</span></span></div></div></div></div></div>
+    <div class="image-config clearfix xs-px3 xs-mb2">
+        <div class="col xs-col-4">
+            <label class="form-label">Image Credit</label>
+            <div data-validation-helper="There's no image credit for the question image." class="text-input-container input-image-credit"><div class="component--textinput  singleline"><textarea class="component--textinput-field text-input xs-block kinda-required" rows="1" placeholder="Who owns this image?"></textarea><p class="xs-text-6 text-gray-lightest xs-mt05 xs-text-right "><b>**bold**</b><span> &nbsp; </span><i>_italic_</i></p></div></div>
+        </div>
+        <div class="col xs-col-4 xs-px2">
+            <label class="form-label">Via</label>
+            <div class="text-input-container input-image-credit-url"><div class="component--textinput  singleline"><textarea class="component--textinput-field text-input xs-block must-be-url" rows="1" placeholder="Where did you find it (URL)?"></textarea></div></div>
+        </div>
+        <div class="col xs-col-4">
+            <label class="form-label">Alt Text</label>
+            <div class="text-input-container input-image-alt-text"><div class="component--textinput  singleline"><textarea class="component--textinput-field text-input xs-block " rows="1" placeholder="What is this an image of?"></textarea></div></div>
+        </div>
+    </div>
+    <!-- end question image area -->
+
+
+    <!-- start scale config -->
+    <div class="scaleArea xs-p3 clearfix"><div class="scale" id="dt-scale-1" data-scale-id="1">
+
+    
+    <div class="clearfix">
+        <div class="scale-config col xs-col-6">
+            <div class="clearfix xs-mb2">
+                <!--hidden value input, remove when live preview is injected QUIZ-269-->
+                <div class="col xs-col-4 xs-pr1 xs-hide">
+                    <label class="form-label nowrap">Min. Value <span class="form-label--required">*</span></label>
+                    <input type="number" data-validation-helper="The minimum scale value for question 1." class="text-input sync-scale scale-range_min integer required" placeholder="0" value="0">
+                    <!-- @TODO OLD CODE value=""> -->
+                </div>
+                <div class="col xs-col-12 sm-col-6 sm-pr1">
+                    <label class="form-label nowrap">Minimum Label<span class="form-label--required">*</span></label>
+                    <input type="text" data-position="min" data-validation-helper="The minimum scale label for question 1." class="text-input sync-scale scale-range_min_label required xs-mb2 sm-mb0" placeholder="Not Cool" value="">
+                </div>
+                <!--hidden value input-->
+                <div class="col xs-col-4 xs-pr1 xs-pt1 xs-hide ">
+                    <label class="form-label nowrap">Max. Value <span class="form-label--required">*</span></label>
+                    <input type="number" data-validation-helper="The maximum scale value for question 1." class="text-input sync-scale scale-range_max integer required" placeholder="10" value="100">
+                    <!--@TODO old code ">-->
+                </div>
+                <div class="col xs-col-12 sm-col-6">
+                    <label class="form-label nowrap">Maximum Label<span class="form-label--required">*</span></label>
+                    <input type="text" data-position="max" data-validation-helper="The maximum scale label for question 1." class="text-input sync-scale scale-range_max_label required" placeholder="Cool" value="">
+                </div>
+            </div>
+
+            <label class="form-label">Mid-range Marker</label>
+            
+            <div class="clearfix xs-mb5">
+                <a class="add-mid-range-label button--transparent" href="javascript:;">+ Add Mid-Range Marker</a>
+            </div>
+        </div>
+        <div class="col xs-col-12 sm-col-6 sm-pl2 xs-pt2">
+            <div class="js-scale-preview ui-slider ui-corner-all ui-slider-horizontal ui-widget ui-widget-content ui-limitslider buzzfeed-sqslider-disabled ui-state-disabled"><div class="sqslider sqslider--cms-personnality-preview  js-sqslider-1" data-id="1">
+    <div class="sqslider__top-labels clearfix xs-flex xs-flex-align-end" aria-hidden="true">
+    <label class="sqslider__label sqslider__label--min js-sqslider__label--min bold">0 undefined</label>
+      <label class="sqslider__label sqslider__label--max js-sqslider__label--max bold">100 undefined</label>
+    </div>
+  <span class="sqslider__visual__bar">
+    <span class="sqslider__visual__line"></span>
+    <span class="sqslider__visual__gradient"></span>
+  </span>
+
+  <div class="sqslider__indicators xs-absolute">
+  </div>
+  <div aria-labelledby="js-scale-quiz__question-1" data-min="0" data-max="100" data-value="50" data-decimal-places="" data-prefix="" data-suffix="" class="js-sqslider__answer sqslider__answer xs-relative">
+      <button type="button" class="ui-slider-handle ui-corner-all ui-state-default js-ui-slider-handle-1" style="left: 50%; padding: 0;" data-id="1" data-no="0" aria-label="slider with range 0 undefined, 100 undefined" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"></button>
+  </div>
+
+  <div class="sqslider__bottom-labels js-sqslider__bottom-labels xs-relative" aria-hidden="true"></div>
+</div>
+</div>
+        </div>
+    </div>
+
+    <div class="clearfix">
+        <div class="clearfix">
+            <div class="col xs-col-5 xs-mb1 bold">Answer Ranges</div>
+            <div class="col xs-col-6 js-mapping-scale-labels">
+                <div class="col xs-col-6 js-mapping-scale-labels--min"></div>
+                <div class="col xs-col-6 xs-text-right js-mapping-scale-labels--max"></div>
+            </div>
+        </div>
+
+        <div class="clearfix js-mappings"><div class="clearfix mapping-parent js-mapping-parent js-mapping-parent-1 xs-mb2" data-mapping-id="1">
+    <div class="col xs-col-5 xs-pr3">
+        <input data-validation-helper="The result mapping for one of one of your mid-range markers." class="text-input sync-scale scale-mapping_input required" value="" style="display: none;"><div class="ms-ctn form-control ms-as-string " style=""><span class="ms-helper popover-top " style="display: none;"></span><div class="ms-sel-ctn"><input type="text" class="" placeholder="No results mapped to this range."></div><div class="ms-trigger"><div class="ms-trigger-ico"></div></div></div>
+    </div>
+    <div class="col xs-col-6 sqslider--cms-personnality-mapping-container xs-mt1">
+        <div class="js-question-mapping-slider ui-slider ui-corner-all ui-slider-horizontal ui-widget ui-widget-content ui-limitslider"><div class="sqslider sqslider--cms-personnality-mapping sqslider--with-handle-label js-sqslider-1" data-id="1">
+  <span class="sqslider__visual__bar">
+    <span class="sqslider__visual__line"></span>
+    <span class="sqslider__visual__gradient"></span>
+  </span>
+
+  <div class="sqslider__indicators xs-absolute">
+  </div>
+  <div aria-labelledby="js-scale-quiz__question-1" data-min="0" data-max="100" data-value="" data-decimal-places="" data-prefix="" data-suffix="%" class="js-sqslider__answer sqslider__answer xs-relative">
+      <button type="button" class="ui-slider-handle ui-corner-all ui-state-default js-ui-slider-handle-1" style="left: 0%; padding: 0px;" data-id="1" data-no="0" aria-label="slider with range to" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="49" tabindex="0"><div class="handle-label">0%</div></button>
+      <button type="button" class="ui-slider-handle ui-corner-all ui-state-default js-ui-slider-handle-1" style="left: 49%; padding: 0px;" data-id="1" data-no="1" aria-label="slider with range to" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="49" tabindex="0"><div class="handle-label">49%</div></button>
+  </div>
+
+    <div class="sqslider__top-labels clearfix xs-flex xs-flex-align-end" aria-hidden="true">
+    <label class="sqslider__label sqslider__label--min js-sqslider__label--min bold"> </label>
+      <label class="sqslider__label sqslider__label--max js-sqslider__label--max bold"> </label>
+    </div>
+  <div class="sqslider__bottom-labels js-sqslider__bottom-labels xs-relative" aria-hidden="true"></div>
+</div>
+<div class="ui-slider-range ui-corner-all ui-widget-header" style="left: 0%; width: 49%;"></div></div>
+        <input type="number" class="scale-mapping_min_value sync-scale-onchange js-hidden" placeholder="0" value="0">
+    </div>
+    <div class="col xs-col-1 xs-pl1">
+        <a class="remove-mapping" href="javascript:;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="svg-gray svg-2 xs-ml2">
+                <use xlink:href="#circle-x"></use>
+            </svg>
+        </a>
+    </div>
+</div>
+<div class="clearfix mapping-parent js-mapping-parent js-mapping-parent-2 xs-mb2" data-mapping-id="2">
+    <div class="col xs-col-5 xs-pr3">
+        <input data-validation-helper="The result mapping for one of one of your mid-range markers." class="text-input sync-scale scale-mapping_input required" value="" style="display: none;"><div class="ms-ctn form-control ms-as-string " style=""><span class="ms-helper popover-top " style="display: none;"></span><div class="ms-sel-ctn"><input type="text" class="" placeholder="No results mapped to this range."></div><div class="ms-trigger"><div class="ms-trigger-ico"></div></div></div>
+    </div>
+    <div class="col xs-col-6 sqslider--cms-personnality-mapping-container xs-mt1">
+        <div class="js-question-mapping-slider ui-slider ui-corner-all ui-slider-horizontal ui-widget ui-widget-content ui-limitslider"><div class="sqslider sqslider--cms-personnality-mapping sqslider--with-handle-label js-sqslider-1" data-id="1">
+  <span class="sqslider__visual__bar">
+    <span class="sqslider__visual__line"></span>
+    <span class="sqslider__visual__gradient"></span>
+  </span>
+
+  <div class="sqslider__indicators xs-absolute">
+  </div>
+  <div aria-labelledby="js-scale-quiz__question-1" data-min="0" data-max="100" data-value="" data-decimal-places="" data-prefix="" data-suffix="%" class="js-sqslider__answer sqslider__answer xs-relative">
+      <button type="button" class="ui-slider-handle ui-corner-all ui-state-default js-ui-slider-handle-1" style="left: 50%; padding: 0;" data-id="1" data-no="0" aria-label="slider with range to" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" tabindex="0"><div class="handle-label">50%</div></button>
+      <button type="button" class="ui-slider-handle ui-corner-all ui-state-default js-ui-slider-handle-1" style="left: 100%; padding: 0px;" data-id="1" data-no="1" aria-label="slider with range to" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" tabindex="0"><div class="handle-label">100%</div></button>
+  </div>
+
+    <div class="sqslider__top-labels clearfix xs-flex xs-flex-align-end" aria-hidden="true">
+    <label class="sqslider__label sqslider__label--min js-sqslider__label--min bold"> </label>
+      <label class="sqslider__label sqslider__label--max js-sqslider__label--max bold"> </label>
+    </div>
+  <div class="sqslider__bottom-labels js-sqslider__bottom-labels xs-relative" aria-hidden="true"></div>
+</div>
+<div class="ui-slider-range ui-corner-all ui-widget-header" style="left: 50%; width: 50%;"></div></div>
+        <input type="number" class="scale-mapping_min_value sync-scale-onchange js-hidden" placeholder="0" value="50">
+    </div>
+    <div class="col xs-col-1 xs-pl1">
+        <a class="remove-mapping" href="javascript:;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 38 38" class="svg-gray svg-2 xs-ml2">
+                <use xlink:href="#circle-x"></use>
+            </svg>
+        </a>
+    </div>
+</div>
+</div>
+
+        <div class="col xs-col-12">
+            <a class="add-mapping" href="javascript:;">+ Add Mapping</a>
+            <a class="js-distribute-mapping button button--secondary button--small xs-float-right" href="javascript:;">Distribute mappings evenly</a>
+        </div>
+    </div>
+    <!-- end results mapping -->
+
+</div>
+</div>
+    <!-- end scale config -->
+
+    <!-- start reveal when answered -->
+    <!-- end reveal when answered area -->
+</div>
+</div>
+
+            <div class="xs-px3">
+                <button id="addQuestion" class="xs-col-12 button button--secondary button--icon">
+                    <svg viewBox="0 0 24 24">
+                        <use xlink:href="#plus"></use>
+                    </svg>
+                    Add Question
+                </button>
+            </div>
+
+        </section>
+
+        
+
+        <section class="main-quiz-section xs-px3" id="section-language">
+            <button class="button button--secondary xs-block xs-mb2" id="languageButton">Language Setup</button>
+            <div id="languageArea" class="clearfix xs-mb3 js-hidden"><div class="clearfix xs-mt2">
+    <div class="col xs-col-4 sm-col-2 xs-p05">
+        <label class="form-label">Name</label>
+    </div>
+    <div class="col xs-col-8 sm-col-4 xs-p05">
+        <label class="form-label">Localised String</label>
+    </div>
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            done
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for done." class="text-input sync-language required" data-id="done" value="Done">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            you_got
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for you_got." class="text-input sync-language required" data-id="you_got" value="You got">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            tweet
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for tweet." class="text-input sync-language required" data-id="tweet" value="Tweet">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            share
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for share." class="text-input sync-language required" data-id="share" value="Share">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            copy_link
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for copy_link." class="text-input sync-language required" data-id="copy_link" value="Copy Link">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            perfect_answers
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for perfect_answers." class="text-input sync-language required" data-id="perfect_answers" value="Perfect answers">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            i_got
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for i_got." class="text-input sync-language required" data-id="i_got" value="I got">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            on
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for on." class="text-input sync-language required" data-id="on" value=" on ">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            wrong
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for wrong." class="text-input sync-language required" data-id="wrong" value="Wrong!">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            correct
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for correct." class="text-input sync-language required" data-id="correct" value="Correct">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            perfect
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for perfect." class="text-input sync-language required" data-id="perfect" value="Perfect!">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            you_chose
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for you_chose." class="text-input sync-language required" data-id="you_chose" value="You chose">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            but_the_correct_answer_is
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for but_the_correct_answer_is." class="text-input sync-language required" data-id="but_the_correct_answer_is" value="but the correct answer is">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            twitter_via
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for twitter_via." class="text-input sync-language required" data-id="twitter_via" value="BuzzFeedUK">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            done_button
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for done_button." class="text-input sync-language required" data-id="done_button" value="I'm done">
+        </div>
+
+</div><div class="language">
+
+        <div class="col xs-col-4 sm-col-2 lang_id xs-p05">
+            retake
+        </div>
+        <div class="col xs-col-8 sm-col-4 xs-p05">
+            <input type="text" data-validation-helper="Language definition for retake." class="text-input sync-language required" data-id="retake" value="Retake">
+        </div>
+
+</div></div>
+        </section>
+
+        <section class="xs-px3 main-quiz-section" id="section-export">
+            <div id="section-error" class="js-hidden"></div>
+            <div class="xs-text-right">
+                <div id="popover-error" class="popover-left js-hidden"></div>
+                <div id="popover-cancel" class="popover-left js-hidden"></div>
+                <button class="button xs-mb2 button--secondary" id="in-progress-cancel">Cancel</button>
+                <button class="button xs-mb2" id="save-quiz">Save &amp; Close</button>
+            </div>
+        </section>
+    </div>
+
+    <div class="modal">
+        <div class="modal__content xs-mt0 sm-mt6 xs-col-12 sm-col-9 md-col-7 lg-col-5">
+            <a class="modal__close js-hide-modal" href="javascript:">
+            <svg viewBox="0 0 38 38" class="modal__close-icon" xmlns="http://www.w3.org/2000/svg">
+              <title>Close</title>
+                <path d="M30.3 10.5l-2.8-2.8-8.5 8.5-8.5-8.5-2.8 2.8 8.5 8.5-8.5 8.5 2.8 2.8 8.5-8.5 8.5 8.5 2.8-2.8-8.5-8.5z"></path>
+            </svg>
+          </a>
+          <div class="js-modal-contents"><h2 class="xs-text-2 bold">Loading...</h2>
+<p class="xs-mt2">At least you're not on hold!</p>
+
+</div>
+        </div>
+    </div>
+
+<script type="text/javascript" src="/static-assets/buzz-format-platform/scale_quiz/js/builder.ced83f9c7837685e1c9a.js"></script>
+
+
+</body>

@@ -1,0 +1,14 @@
+{
+  "input": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_user_posts.jsonl",
+  "out": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_quiz_posts.jsonl",
+  "txt": "C:\\Users\\Admin\\extention-crawl-data\\buzzfeed_quiz_posts.txt",
+  "seen_lines": 595837,
+  "processed": 475765,
+  "matched_quizzes": 48577,
+  "skipped": 259067,
+  "errors": 138581,
+  "elapsed_sec": 1183,
+  "processed_per_sec": 402.18,
+  "total_mb_read": 12287.1,
+  "avg_kb_per_request": 26.4
+}
