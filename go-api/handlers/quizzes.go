@@ -137,6 +137,11 @@ func (a *App) GetQuizDetail(w http.ResponseWriter, r *http.Request) {
 		return
 	}
 
+	if strings.HasSuffix(pathPart, "/answers") {
+		a.getQuizAnswersSimpleHandler(w, r, strings.TrimSuffix(pathPart, "/answers"))
+		return
+	}
+
 	id := pathPart
 	if strings.Contains(id, "/") {
 		writeJSON(w, http.StatusBadRequest, errorResponse{Error: "invalid quiz id"})

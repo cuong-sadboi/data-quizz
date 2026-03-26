@@ -28,19 +28,25 @@ go run .
 ## 4) Endpoint
 
 - `GET /health`
+- `GET /api/stats`
+- `GET /api/quiz-types`
 - `GET /api/quizzes?limit=20&offset=0&type=personality`
 - `GET /api/quizzes/{quiz_id}`
 - `GET /api/quizzes/{quiz_id}/questions`
 - `GET /api/quizzes/{quiz_id}/results`
+- `GET /api/quizzes/{quiz_id}/answers`
 
 ## 5) Vi du curl
 
 ```bash
 curl http://localhost:8080/health
+curl http://localhost:8080/api/stats
+curl http://localhost:8080/api/quiz-types
 curl "http://localhost:8080/api/quizzes?limit=10&offset=0"
 curl http://localhost:8080/api/quizzes/<quiz_id>
 curl http://localhost:8080/api/quizzes/<quiz_id>/questions
 curl http://localhost:8080/api/quizzes/<quiz_id>/results
+curl http://localhost:8080/api/quizzes/<quiz_id>/answers
 ```
 
 ## 6) Swagger Documentation

@@ -87,6 +87,26 @@ type simpleResult struct {
 	Description string `json:"description"`
 }
 
+type simpleAnswer struct {
+	ID         int    `json:"id"`
+	QuestionID int    `json:"question_id"`
+	Question   string `json:"question"`
+	Text       string `json:"text"`
+	IsCorrect  bool   `json:"isCorrect"`
+}
+
+type quizTypeCount struct {
+	Type  string `json:"type"`
+	Count int64  `json:"count"`
+}
+
+type apiStats struct {
+	QuizzesCount   int64 `json:"quizzes_count"`
+	QuestionsCount int64 `json:"questions_count"`
+	AnswersCount   int64 `json:"answers_count"`
+	ResultsCount   int64 `json:"results_count"`
+}
+
 type errorResponse struct {
 	Error string `json:"error"`
 }

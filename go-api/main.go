@@ -22,6 +22,8 @@ func main() {
 
 	mux := http.NewServeMux()
 	mux.HandleFunc("/health", a.HealthCheck)
+	mux.HandleFunc("/api/stats", a.GetStats)
+	mux.HandleFunc("/api/quiz-types", a.ListQuizTypes)
 	mux.HandleFunc("/api/quizzes", a.ListQuizzes)
 	mux.HandleFunc("/api/quizzes/", a.GetQuizDetail)
 	mux.HandleFunc("/swagger/", a.ServeSwagger)

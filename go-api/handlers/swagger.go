@@ -137,6 +137,47 @@ func serveSwaggerJSON(w http.ResponseWriter) {
         }
       }
     },
+    "/api/stats": {
+      "get": {
+        "summary": "Get API stats",
+        "description": "Get aggregated counts for quizzes, questions, answers and results",
+        "tags": ["stats"],
+        "consumes": ["application/json"],
+        "produces": ["application/json"],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {"$ref": "#/definitions/apiStats"}
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "schema": {"$ref": "#/definitions/errorResponse"}
+          }
+        }
+      }
+    },
+    "/api/quiz-types": {
+      "get": {
+        "summary": "List quiz types",
+        "description": "Get distinct quiz types with quiz counts",
+        "tags": ["quizzes"],
+        "consumes": ["application/json"],
+        "produces": ["application/json"],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {"$ref": "#/definitions/quizTypeCount"}
+            }
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "schema": {"$ref": "#/definitions/errorResponse"}
+          }
+        }
+      }
+    },
     "/api/quizzes/{quiz_id}": {
       "get": {
         "summary": "Get quiz detail",
@@ -250,6 +291,45 @@ func serveSwaggerJSON(w http.ResponseWriter) {
           }
         }
       }
+    },
+    "/api/quizzes/{quiz_id}/answers": {
+      "get": {
+        "summary": "Get quiz answers (simplified)",
+        "description": "Get flattened list of answers with question text",
+        "tags": ["quizzes"],
+        "consumes": ["application/json"],
+        "produces": ["application/json"],
+        "parameters": [
+          {
+            "name": "quiz_id",
+            "in": "path",
+            "description": "Quiz ID (UUID)",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "type": "array",
+              "items": {"$ref": "#/definitions/simpleAnswer"}
+            }
+          },
+          "400": {
+            "description": "Invalid quiz ID",
+            "schema": {"$ref": "#/definitions/errorResponse"}
+          },
+          "404": {
+            "description": "Quiz not found",
+            "schema": {"$ref": "#/definitions/errorResponse"}
+          },
+          "500": {
+            "description": "Internal Server Error",
+            "schema": {"$ref": "#/definitions/errorResponse"}
+          }
+        }
+      }
     }
   },
   "definitions": {
@@ -286,6 +366,32 @@ func serveSwaggerJSON(w http.ResponseWriter) {
         "id": {"type": "integer"},
         "title": {"type": "string"},
         "description": {"type": "string"}
+      }
+    },
+    "simpleAnswer": {
+      "type": "object",
+      "properties": {
+        "id": {"type": "integer"},
+        "question_id": {"type": "integer"},
+        "question": {"type": "string"},
+        "text": {"type": "string"},
+        "isCorrect": {"type": "boolean"}
+      }
+    },
+    "quizTypeCount": {
+      "type": "object",
+      "properties": {
+        "type": {"type": "string"},
+        "count": {"type": "integer", "format": "int64"}
+      }
+    },
+    "apiStats": {
+      "type": "object",
+      "properties": {
+        "quizzes_count": {"type": "integer", "format": "int64"},
+        "questions_count": {"type": "integer", "format": "int64"},
+        "answers_count": {"type": "integer", "format": "int64"},
+        "results_count": {"type": "integer", "format": "int64"}
       }
     },
     "quizDetail": {
